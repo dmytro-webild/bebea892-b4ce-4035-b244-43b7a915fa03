@@ -25,7 +25,7 @@ export default function WebAgency2Page() {
       sizing="medium"
       background="none"
       cardStyle="glass-elevated"
-      primaryButtonStyle="metallic"
+      primaryButtonStyle="gradient"
       secondaryButtonStyle="glass"
       headingFontWeight="medium"
     >
@@ -194,7 +194,7 @@ export default function WebAgency2Page() {
         <FeatureCardSixteen
           title="Why Choose Webild"
           description="See the difference a professional web agency makes."
-          textboxLayout="split-actions"
+          textboxLayout="default"
           buttons={[{ text: "Start Your Project", href: "#contact" }]}
           useInvertedBackground={false}
           animationType="slide-up"
